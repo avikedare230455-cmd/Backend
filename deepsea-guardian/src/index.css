@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ocean-900 text-white font-sans overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-ocean-800/60 backdrop-blur-md border border-ocean-700/50 rounded-xl shadow-lg;
+  }
+  .glow-border {
+    @apply border border-bioluminescent-cyan/30 shadow-[0_0_15px_rgba(0,243,255,0.1)];
+  }
+  .glow-text {
+    @apply text-bioluminescent-cyan drop-shadow-[0_0_8px_rgba(0,243,255,0.5)];
+  }
+}
+
+/* Custom scrollbar for a sleek look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-ocean-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-ocean-700 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-bioluminescent-blue;
+}
